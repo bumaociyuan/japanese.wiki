@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/bumaociyuan/japanese/master/1.png)
