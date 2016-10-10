@@ -9,6 +9,11 @@
 三省堂必携辞书：包含一部类语（同义语）词典，一部谚语惯用句词典。
 斉藤和英大辞典：这部是新添加的分享词典，词汇量很可观。忘了是哪里下来的了，没有收到好用的英和词典，哪位有的话请推荐给我。
 
+系统自带字典 http://lightcss.com/mac-dictionary/
+
+https://github.com/jjgod/mac-dictionary-kit
+http://abloz.com/huzheng/stardict-dic/zh_CN/
+
 ## input
 
 輸入技巧：
