@@ -11,7 +11,7 @@
 
 ## 系统自带字典添加日语字典 http://lightcss.com/mac-dictionary/
 
-* [app](https://github.com/jjgod/mac-dictionary-kit) 
+* [mac-dictionary-kit](https://github.com/jjgod/mac-dictionary-kit)  Dictionary conversion tool for Mac OS X 10.5 and above
 * [星际译王词库](http://abloz.com/huzheng/stardict-dic/zh_CN/)
 
 ## input
